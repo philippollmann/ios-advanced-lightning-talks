@@ -1,0 +1,16 @@
+# The Roboflow dataset is downloaded by a human (it needs an account) and must never be committed.
+TrainingData/
+*.zip
+
+# Create ML documents and training checkpoints
+*.mlproj
+Scripts/Output/
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
